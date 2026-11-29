@@ -1,0 +1,1533 @@
+{
+ "log": [
+  {
+   "session": "s1",
+   "step": "project.create",
+   "result": {
+    "name": "hunt",
+    "path": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/hunt_p1.vcproj",
+    "store": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/hunt_p1.vcobj",
+    "volume": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr"
+   },
+   "ok": true,
+   "seconds": 0.01
+  },
+  {
+   "session": "s1",
+   "step": "volume.open",
+   "result": {
+    "opened": true,
+    "volumeId": "20250521151220-8.640um-1.2m-116keV-masked.zarr-84a3d170bf03b388",
+    "volumeIds": [
+     "20250521151220-8.640um-1.2m-116keV-masked.zarr-84a3d170bf03b388"
+    ],
+    "vpkgPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1"
+   },
+   "ok": true,
+   "seconds": 4.65
+  },
+  {
+   "session": "s1",
+   "step": "objects.import",
+   "result": {
+    "launch": {
+     "jobId": "job-1",
+     "kind": "objects.import",
+     "source": "import",
+     "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001"
+    },
+    "job": {
+     "consoleTail": [],
+     "externalId": null,
+     "finishedAtMs": 1795982399114,
+     "jobId": "job-1",
+     "kind": "objects.import",
+     "label": "import surface from $HOME/vesuvius/edge_repair_39_5_build/fixture1447/untrimmed.tifxyz",
+     "message": "Imported 1 object(s); 0 problem(s)",
+     "outputPath": null,
+     "progress": {
+      "completed": 1,
+      "detail": "",
+      "total": 1
+     },
+     "progressHistory": [
+      {
+       "jobId": "job-1",
+       "kind": "objects.import",
+       "message": "import surface from $HOME/vesuvius/edge_repair_39_5_build/fixture1447/untrimmed.tifxyz",
+       "phase": "started",
+       "seq": 1,
+       "source": "import"
+      },
+      {
+       "jobId": "job-1",
+       "kind": "objects.import",
+       "message": "0/1 untrimmed.tifxyz",
+       "phase": "progress",
+       "seq": 2,
+       "source": "import"
+      },
+      {
+       "jobId": "job-1",
+       "kind": "objects.import",
+       "message": "1/1 ",
+       "phase": "progress",
+       "seq": 3,
+       "source": "import"
+      },
+      {
+       "jobId": "job-1",
+       "kind": "objects.import",
+       "message": "Imported 1 object(s); 0 problem(s)",
+       "phase": "finished",
+       "result": {
+        "cancelled": false,
+        "edgesImported": 0,
+        "existing": [],
+        "fatalError": null,
+        "ingested": 1,
+        "problems": [],
+        "projectReplaced": false,
+        "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+        "uuids": [
+         "fb43f412-4ee6-5092-b65b-170493102487"
+        ]
+       },
+       "seq": 4,
+       "source": "import",
+       "success": true
+      }
+     ],
+     "result": {
+      "cancelled": false,
+      "edgesImported": 0,
+      "existing": [],
+      "fatalError": null,
+      "ingested": 1,
+      "problems": [],
+      "projectReplaced": false,
+      "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+      "uuids": [
+       "fb43f412-4ee6-5092-b65b-170493102487"
+      ]
+     },
+     "source": "import",
+     "startedAtMs": 1795982399109,
+     "state": "succeeded"
+    }
+   },
+   "ok": true,
+   "seconds": 0.33
+  },
+  {
+   "session": "s1",
+   "step": "segments.activate",
+   "ok": false,
+   "bridge_error": {
+    "code": -32007,
+    "data": {
+     "detail": "unknown surface: fb43f412-4ee6-5092-b65b-170493102487",
+     "id": "fb43f412-4ee6-5092-b65b-170493102487",
+     "kind": "segment"
+    },
+    "message": "Segment not found"
+   },
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "export.pristine",
+   "result": {
+    "res": {
+     "launch": {
+      "jobId": "job-2",
+      "kind": "objects.export",
+      "objectKind": "surface",
+      "source": "export",
+      "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+      "uuid": "fb43f412-4ee6-5092-b65b-170493102487"
+     },
+     "job": {
+      "consoleTail": [],
+      "externalId": null,
+      "finishedAtMs": 1795982399162,
+      "jobId": "job-2",
+      "kind": "objects.export",
+      "label": "export fb43f412-4ee6-5092-b65b-170493102487 to /dev/shm/vc3d_hunt_20261130/hunt/gui1/e_pristine",
+      "message": "Exported fb43f412-4ee6-5092-b65b-170493102487",
+      "outputPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_pristine",
+      "progress": null,
+      "progressHistory": [
+       {
+        "jobId": "job-2",
+        "kind": "objects.export",
+        "message": "export fb43f412-4ee6-5092-b65b-170493102487 to /dev/shm/vc3d_hunt_20261130/hunt/gui1/e_pristine",
+        "phase": "started",
+        "seq": 1,
+        "source": "export"
+       },
+       {
+        "jobId": "job-2",
+        "kind": "objects.export",
+        "message": "Exported fb43f412-4ee6-5092-b65b-170493102487",
+        "outputPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_pristine",
+        "phase": "finished",
+        "result": {
+         "geometryRevision": "a0f1f569-b7b4-443d-97ed-74c88a7de71f",
+         "kind": "surface",
+         "path": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_pristine",
+         "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+         "uuid": "fb43f412-4ee6-5092-b65b-170493102487",
+         "version": {
+          "generation": "dd3229c2-9a7b-452e-acb4-afbc347be6ff",
+          "object": "fb43f412-4ee6-5092-b65b-170493102487",
+          "store": "116ab827-f1ea-4520-9674-e269f1d90fba",
+          "version": 1
+         }
+        },
+        "seq": 2,
+        "source": "export",
+        "success": true
+       }
+      ],
+      "result": {
+       "geometryRevision": "a0f1f569-b7b4-443d-97ed-74c88a7de71f",
+       "kind": "surface",
+       "path": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_pristine",
+       "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+       "uuid": "fb43f412-4ee6-5092-b65b-170493102487",
+       "version": {
+        "generation": "dd3229c2-9a7b-452e-acb4-afbc347be6ff",
+        "object": "fb43f412-4ee6-5092-b65b-170493102487",
+        "store": "116ab827-f1ea-4520-9674-e269f1d90fba",
+        "version": 1
+       }
+      },
+      "source": "export",
+      "startedAtMs": 1795982399119,
+      "state": "succeeded"
+     }
+    },
+    "shape": [
+     24,
+     64,
+     3
+    ],
+    "equal_source": true,
+    "valid": 1536
+   },
+   "ok": true,
+   "seconds": 0.27
+  },
+  {
+   "session": "s1",
+   "step": "segments.rename",
+   "result": {
+    "id": "fb43f412-4ee6-5092-b65b-170493102487",
+    "name": "hunt renamed"
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "tags.approved",
+   "result": {
+    "enabled": true,
+    "segmentId": "fb43f412-4ee6-5092-b65b-170493102487",
+    "tag": "approved"
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "tags.inspect_on",
+   "result": {
+    "enabled": true,
+    "segmentId": "fb43f412-4ee6-5092-b65b-170493102487",
+    "tag": "inspect"
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "tags.inspect_off",
+   "result": {
+    "enabled": false,
+    "segmentId": "fb43f412-4ee6-5092-b65b-170493102487",
+    "tag": "inspect"
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "segments.list",
+   "result": {
+    "loading": false,
+    "segments": [
+     {
+      "active": false,
+      "bound": true,
+      "catalog": false,
+      "id": "fb43f412-4ee6-5092-b65b-170493102487",
+      "name": "untrimmed",
+      "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+      "tags": [
+       "untrimmed.tifxyz"
+      ],
+      "writable": true
+     }
+    ]
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "points.add_collection",
+   "result": {
+    "collectionId": 1,
+    "name": "hunt-A",
+    "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+    "uuid": "f03885f8-ba69-4103-b7f6-69b3d37b1e9d"
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "points.commit",
+   "result": {
+    "collectionId": 1,
+    "pointIds": [
+     1,
+     2,
+     3
+    ],
+    "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+    "uuid": "f03885f8-ba69-4103-b7f6-69b3d37b1e9d"
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "points.list",
+   "result": {
+    "collections": [
+     {
+      "color": [
+       0.8401877284049988,
+       0.39438292384147644,
+       0.7830992341041565
+      ],
+      "id": 1,
+      "name": "hunt-A",
+      "points": [
+       {
+        "id": 3,
+        "position": {
+         "x": 5144.26416015625,
+         "y": 2967.522216796875,
+         "z": 21959.6484375
+        },
+        "winding": null
+       },
+       {
+        "id": 2,
+        "position": {
+         "x": 5139.26416015625,
+         "y": 2967.522216796875,
+         "z": 21959.6484375
+        },
+        "winding": null
+       },
+       {
+        "id": 1,
+        "position": {
+         "x": 5134.26416015625,
+         "y": 2967.522216796875,
+         "z": 21959.6484375
+        },
+        "winding": null
+       }
+      ],
+      "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+      "uuid": "f03885f8-ba69-4103-b7f6-69b3d37b1e9d"
+     }
+    ]
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "points.update_point",
+   "result": {
+    "collectionId": 1,
+    "id": 2,
+    "position": {
+     "x": 5141.76416015625,
+     "y": 2968.522216796875,
+     "z": 21959.6484375
+    },
+    "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+    "uuid": "f03885f8-ba69-4103-b7f6-69b3d37b1e9d",
+    "winding": null
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "points.remove_point",
+   "result": {
+    "collectionId": 1,
+    "pointId": 1,
+    "removed": true,
+    "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+    "uuid": "f03885f8-ba69-4103-b7f6-69b3d37b1e9d"
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "points.rename_collection",
+   "result": {
+    "collectionId": 1,
+    "name": "hunt-B",
+    "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+    "uuid": "f03885f8-ba69-4103-b7f6-69b3d37b1e9d"
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "points.set_metadata",
+   "result": {
+    "absoluteWindingNumber": true,
+    "collectionId": 1,
+    "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+    "uuid": "f03885f8-ba69-4103-b7f6-69b3d37b1e9d"
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "points.list_after",
+   "result": {
+    "collections": [
+     {
+      "color": [
+       0.8401877284049988,
+       0.39438292384147644,
+       0.7830992341041565
+      ],
+      "id": 1,
+      "name": "hunt-B",
+      "points": [
+       {
+        "id": 3,
+        "position": {
+         "x": 5144.26416015625,
+         "y": 2967.522216796875,
+         "z": 21959.6484375
+        },
+        "winding": null
+       },
+       {
+        "id": 2,
+        "position": {
+         "x": 5141.76416015625,
+         "y": 2968.522216796875,
+         "z": 21959.6484375
+        },
+        "winding": null
+       }
+      ],
+      "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+      "uuid": "f03885f8-ba69-4103-b7f6-69b3d37b1e9d"
+     }
+    ]
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "render.tifxyz",
+   "result": {
+    "res": {
+     "launch": {
+      "jobId": "job-3",
+      "kind": "render.tifxyz",
+      "outputDir": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/gui_render/layers",
+      "outputFormat": "tif_stack",
+      "source": "tool",
+      "volumeId": "20250521151220-8.640um-1.2m-116keV-masked.zarr-84a3d170bf03b388"
+     },
+     "job": {
+      "consoleTail": [
+       "\r  tile 1/40 (2%)  0.2 tiles/s  0m05s  eta 3m35s",
+       "\r  tile 3/40 (7%)  0.5 tiles/s  0m06s  eta 1m21s",
+       "\r  tile 4/40 (10%)  0.4 tiles/s  0m08s  eta 1m20s",
+       "\r  tile 5/40 (12%)  0.5 tiles/s  0m09s  eta 1m09s",
+       "\r  tile 6/40 (15%)  0.5 tiles/s  0m11s  eta 1m07s",
+       "\r  tile 8/40 (20%)  0.6 tiles/s  0m13s  eta 0m52s",
+       "\r  tile 9/40 (22%)  0.6 tiles/s  0m14s  eta 0m49s",
+       "\r  tile 13/40 (32%)  0.8 tiles/s  0m15s  eta 0m32s",
+       "\r  tile 15/40 (37%)  0.9 tiles/s  0m17s  eta 0m28s",
+       "\r  tile 19/40 (47%)  1.0 tiles/s  0m18s  eta 0m20s",
+       "\r  tile 22/40 (55%)  1.1 tiles/s  0m19s  eta 0m16s",
+       "\r  tile 25/40 (62%)  1.1 tiles/s  0m21s  eta 0m13s",
+       "\r  tile 31/40 (77%)  1.3 tiles/s  0m23s  eta 0m06s",
+       "\r  tile 34/40 (85%)  1.4 tiles/s  0m24s  eta 0m04s",
+       "\r  tile 38/40 (95%)  1.3 tiles/s  0m29s  eta 0m01s",
+       "\r  tile 40/40 (100%)  1.4 tiles/s  0m29s  eta 0m00s",
+       "Remote zarr streaming: https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr",
+       "zarr dataset size for group 0 [24297 8343 8343 ]",
+       "Source dtype: uint8",
+       "chunk shape [128 128 128 ]",
+       "Voxel size (remote volume metadata): 8.64 micrometer",
+       "Surface interpolation: bicubic",
+       "Rendering: fb43f412-4ee6-5092-b65b-170493102487 -> /dev/shm/vc3d_hunt_20261130/hunt/gui1/gui_render/layers (tif)",
+       "ds_level=0 ds_scale=1 sA=1 Pg=1 render_scale=1",
+       "rendering 1280x480 at scale 1 crop [1280\u00d7480 from (0,0)]"
+      ],
+      "externalId": null,
+      "finishedAtMs": 1795982428600,
+      "jobId": "job-3",
+      "kind": "render.tifxyz",
+      "label": "Render segment",
+      "message": "vc_render_tifxyz completed successfully",
+      "outputPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/gui_render",
+      "progress": null,
+      "progressHistory": [
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "Starting vc_render_tifxyz for: fb43f412-4ee6-5092-b65b-170493102487",
+        "phase": "started",
+        "seq": 1,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 1/40 (2%)  0.2 tiles/s  0m05s  eta 3m35s",
+        "phase": "output",
+        "seq": 2,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 3/40 (7%)  0.5 tiles/s  0m06s  eta 1m21s",
+        "phase": "output",
+        "seq": 3,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 4/40 (10%)  0.4 tiles/s  0m08s  eta 1m20s",
+        "phase": "output",
+        "seq": 4,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 5/40 (12%)  0.5 tiles/s  0m09s  eta 1m09s",
+        "phase": "output",
+        "seq": 5,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 6/40 (15%)  0.5 tiles/s  0m11s  eta 1m07s",
+        "phase": "output",
+        "seq": 6,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 8/40 (20%)  0.6 tiles/s  0m13s  eta 0m52s",
+        "phase": "output",
+        "seq": 7,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 9/40 (22%)  0.6 tiles/s  0m14s  eta 0m49s",
+        "phase": "output",
+        "seq": 8,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 13/40 (32%)  0.8 tiles/s  0m15s  eta 0m32s",
+        "phase": "output",
+        "seq": 9,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 15/40 (37%)  0.9 tiles/s  0m17s  eta 0m28s",
+        "phase": "output",
+        "seq": 10,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 19/40 (47%)  1.0 tiles/s  0m18s  eta 0m20s",
+        "phase": "output",
+        "seq": 11,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 22/40 (55%)  1.1 tiles/s  0m19s  eta 0m16s",
+        "phase": "output",
+        "seq": 12,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 25/40 (62%)  1.1 tiles/s  0m21s  eta 0m13s",
+        "phase": "output",
+        "seq": 13,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 31/40 (77%)  1.3 tiles/s  0m23s  eta 0m06s",
+        "phase": "output",
+        "seq": 14,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 34/40 (85%)  1.4 tiles/s  0m24s  eta 0m04s",
+        "phase": "output",
+        "seq": 15,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "tile 38/40 (95%)  1.3 tiles/s  0m29s  eta 0m01s",
+        "phase": "output",
+        "seq": 16,
+        "source": "tool"
+       },
+       {
+        "jobId": "job-3",
+        "kind": "render.tifxyz",
+        "message": "vc_render_tifxyz completed successfully",
+        "outputPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/gui_render",
+        "phase": "finished",
+        "result": null,
+        "seq": 17,
+        "source": "tool",
+        "success": true
+       }
+      ],
+      "result": null,
+      "source": "tool",
+      "startedAtMs": 1795982399401,
+      "state": "succeeded"
+     }
+    },
+    "shape": [
+     5,
+     480,
+     1280
+    ],
+    "files": [
+     "layers",
+     "layers/00.tif",
+     "layers/01.tif",
+     "layers/02.tif",
+     "layers/03.tif",
+     "layers/04.tif"
+    ],
+    "cli_shape": [
+     5,
+     480,
+     1280
+    ],
+    "n_diff_vs_cli": 0
+   },
+   "ok": true,
+   "seconds": 29.47
+  },
+  {
+   "session": "s1",
+   "step": "flatten.slim",
+   "result": {
+    "res": {
+     "launch": {
+      "jobId": "job-4",
+      "kind": "flatten.slim",
+      "outputName": "hunt flat",
+      "source": "flatten"
+     },
+     "job": {
+      "consoleTail": [],
+      "externalId": null,
+      "finishedAtMs": 1795982429732,
+      "jobId": "job-4",
+      "kind": "flatten.slim",
+      "label": "hunt flat",
+      "message": "SLIM-flatten complete: hunt flat",
+      "outputPath": "5d828ed3-d146-491b-88dc-c791330b840b",
+      "progress": null,
+      "progressHistory": [
+       {
+        "jobId": "job-4",
+        "kind": "flatten.slim",
+        "message": "SLIM flatten",
+        "phase": "started",
+        "seq": 1,
+        "source": "flatten"
+       },
+       {
+        "jobId": "job-4",
+        "kind": "flatten.slim",
+        "message": "SLIM-flatten complete: hunt flat",
+        "outputPath": "5d828ed3-d146-491b-88dc-c791330b840b",
+        "phase": "finished",
+        "result": null,
+        "seq": 2,
+        "source": "flatten",
+        "success": true
+       }
+      ],
+      "result": null,
+      "source": "flatten",
+      "startedAtMs": 1795982428872,
+      "state": "succeeded"
+     }
+    },
+    "new_segments": [
+     {
+      "active": false,
+      "bound": true,
+      "catalog": false,
+      "id": "5d828ed3-d146-491b-88dc-c791330b840b",
+      "name": "hunt flat",
+      "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+      "tags": [],
+      "writable": true
+     }
+    ],
+    "export": {
+     "res": {
+      "launch": {
+       "jobId": "job-5",
+       "kind": "objects.export",
+       "objectKind": "surface",
+       "source": "export",
+       "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+       "uuid": "5d828ed3-d146-491b-88dc-c791330b840b"
+      },
+      "job": {
+       "consoleTail": [],
+       "externalId": null,
+       "finishedAtMs": 1795982429939,
+       "jobId": "job-5",
+       "kind": "objects.export",
+       "label": "export 5d828ed3-d146-491b-88dc-c791330b840b to /dev/shm/vc3d_hunt_20261130/hunt/gui1/e_flat",
+       "message": "Exported 5d828ed3-d146-491b-88dc-c791330b840b",
+       "outputPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_flat",
+       "progress": null,
+       "progressHistory": [
+        {
+         "jobId": "job-5",
+         "kind": "objects.export",
+         "message": "export 5d828ed3-d146-491b-88dc-c791330b840b to /dev/shm/vc3d_hunt_20261130/hunt/gui1/e_flat",
+         "phase": "started",
+         "seq": 1,
+         "source": "export"
+        },
+        {
+         "jobId": "job-5",
+         "kind": "objects.export",
+         "message": "Exported 5d828ed3-d146-491b-88dc-c791330b840b",
+         "outputPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_flat",
+         "phase": "finished",
+         "result": {
+          "geometryRevision": "73226746-f7fa-4a6e-ba1f-566eb694b899",
+          "kind": "surface",
+          "path": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_flat",
+          "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+          "uuid": "5d828ed3-d146-491b-88dc-c791330b840b",
+          "version": {
+           "generation": "dd3229c2-9a7b-452e-acb4-afbc347be6ff",
+           "object": "5d828ed3-d146-491b-88dc-c791330b840b",
+           "store": "116ab827-f1ea-4520-9674-e269f1d90fba",
+           "version": 2
+          }
+         },
+         "seq": 2,
+         "source": "export",
+         "success": true
+        }
+       ],
+       "result": {
+        "geometryRevision": "73226746-f7fa-4a6e-ba1f-566eb694b899",
+        "kind": "surface",
+        "path": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_flat",
+        "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+        "uuid": "5d828ed3-d146-491b-88dc-c791330b840b",
+        "version": {
+         "generation": "dd3229c2-9a7b-452e-acb4-afbc347be6ff",
+         "object": "5d828ed3-d146-491b-88dc-c791330b840b",
+         "store": "116ab827-f1ea-4520-9674-e269f1d90fba",
+         "version": 2
+        }
+       },
+       "source": "export",
+       "startedAtMs": 1795982429879,
+       "state": "succeeded"
+      }
+     },
+     "shape": [
+      24,
+      64,
+      3
+     ],
+     "equal_source": false,
+     "valid": 1365
+    }
+   },
+   "ok": true,
+   "seconds": 1.27
+  },
+  {
+   "session": "s1",
+   "step": "segment.crop_bounds",
+   "ok": false,
+   "bridge_error": {
+    "code": -32005,
+    "data": {
+     "detail": "Select surface fb43f412-4ee6-5092-b65b-170493102487 first."
+    },
+    "message": "Crop failed"
+   },
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "export.after_crop",
+   "result": {
+    "res": {
+     "launch": {
+      "jobId": "job-6",
+      "kind": "objects.export",
+      "objectKind": "surface",
+      "source": "export",
+      "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+      "uuid": "fb43f412-4ee6-5092-b65b-170493102487"
+     },
+     "job": {
+      "consoleTail": [],
+      "externalId": null,
+      "finishedAtMs": 1795982430186,
+      "jobId": "job-6",
+      "kind": "objects.export",
+      "label": "export fb43f412-4ee6-5092-b65b-170493102487 to /dev/shm/vc3d_hunt_20261130/hunt/gui1/e_after_crop",
+      "message": "Exported fb43f412-4ee6-5092-b65b-170493102487",
+      "outputPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_after_crop",
+      "progress": null,
+      "progressHistory": [
+       {
+        "jobId": "job-6",
+        "kind": "objects.export",
+        "message": "export fb43f412-4ee6-5092-b65b-170493102487 to /dev/shm/vc3d_hunt_20261130/hunt/gui1/e_after_crop",
+        "phase": "started",
+        "seq": 1,
+        "source": "export"
+       },
+       {
+        "jobId": "job-6",
+        "kind": "objects.export",
+        "message": "Exported fb43f412-4ee6-5092-b65b-170493102487",
+        "outputPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_after_crop",
+        "phase": "finished",
+        "result": {
+         "geometryRevision": "a0f1f569-b7b4-443d-97ed-74c88a7de71f",
+         "kind": "surface",
+         "path": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_after_crop",
+         "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+         "uuid": "fb43f412-4ee6-5092-b65b-170493102487",
+         "version": {
+          "generation": "dd3229c2-9a7b-452e-acb4-afbc347be6ff",
+          "object": "fb43f412-4ee6-5092-b65b-170493102487",
+          "store": "116ab827-f1ea-4520-9674-e269f1d90fba",
+          "version": 5
+         }
+        },
+        "seq": 2,
+        "source": "export",
+        "success": true
+       }
+      ],
+      "result": {
+       "geometryRevision": "a0f1f569-b7b4-443d-97ed-74c88a7de71f",
+       "kind": "surface",
+       "path": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_after_crop",
+       "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+       "uuid": "fb43f412-4ee6-5092-b65b-170493102487",
+       "version": {
+        "generation": "dd3229c2-9a7b-452e-acb4-afbc347be6ff",
+        "object": "fb43f412-4ee6-5092-b65b-170493102487",
+        "store": "116ab827-f1ea-4520-9674-e269f1d90fba",
+        "version": 5
+       }
+      },
+      "source": "export",
+      "startedAtMs": 1795982430139,
+      "state": "succeeded"
+     }
+    },
+    "shape": [
+     24,
+     64,
+     3
+    ],
+    "equal_source": true,
+    "valid": 1536
+   },
+   "ok": true,
+   "seconds": 0.26
+  },
+  {
+   "session": "s1",
+   "step": "project.save_as",
+   "ok": false,
+   "bridge_error": {
+    "code": -32005,
+    "data": {
+     "detail": "Unknown volume id: 20250521151220-8.640um-1.2m-116keV-masked.zarr-84a3d170bf03b388",
+     "path": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/hunt_p2.vcproj"
+    },
+    "message": "The project was saved but could not be reopened"
+   },
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "state.project",
+   "result": {
+    "entries": [
+     {
+      "kind": "volume",
+      "location": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr",
+      "scope": "everyone"
+     }
+    ],
+    "name": "hunt",
+    "path": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/hunt_p1.vcproj",
+    "writable": true
+   },
+   "ok": true,
+   "seconds": 0.02
+  },
+  {
+   "session": "s1",
+   "step": "segments.delete_flat",
+   "result": {
+    "deleted": [
+     "5d828ed3-d146-491b-88dc-c791330b840b"
+    ]
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "segments.list_end",
+   "result": {
+    "loading": false,
+    "segments": [
+     {
+      "active": false,
+      "bound": true,
+      "catalog": false,
+      "id": "5d828ed3-d146-491b-88dc-c791330b840b",
+      "name": "hunt flat",
+      "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+      "tags": [],
+      "writable": true
+     },
+     {
+      "active": false,
+      "bound": true,
+      "catalog": false,
+      "id": "fb43f412-4ee6-5092-b65b-170493102487",
+      "name": "hunt renamed",
+      "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+      "tags": [
+       "approved",
+       "untrimmed.tifxyz"
+      ],
+      "writable": true
+     }
+    ]
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "step": "points.list_end",
+   "result": {
+    "collections": [
+     {
+      "color": [
+       0.8401877284049988,
+       0.39438292384147644,
+       0.7830992341041565
+      ],
+      "id": 1,
+      "name": "hunt-B",
+      "points": [
+       {
+        "id": 3,
+        "position": {
+         "x": 5144.26416015625,
+         "y": 2967.522216796875,
+         "z": 21959.6484375
+        },
+        "winding": null
+       },
+       {
+        "id": 2,
+        "position": {
+         "x": 5141.76416015625,
+         "y": 2968.522216796875,
+         "z": 21959.6484375
+        },
+        "winding": null
+       }
+      ],
+      "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+      "uuid": "f03885f8-ba69-4103-b7f6-69b3d37b1e9d"
+     }
+    ]
+   },
+   "ok": true,
+   "seconds": 0.0
+  },
+  {
+   "session": "s1",
+   "exit_code": -15
+  },
+  {
+   "session": "s2_reopen_p2",
+   "step": "volume.open",
+   "result": {
+    "opened": true,
+    "volumeId": "20250521151220",
+    "volumeIds": [
+     "20250521151220"
+    ],
+    "vpkgPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1"
+   },
+   "ok": true,
+   "seconds": 0.53
+  },
+  {
+   "session": "s2_reopen_p2",
+   "step": "segments.list",
+   "result": {
+    "loading": false,
+    "segments": [
+     {
+      "active": false,
+      "bound": false,
+      "catalog": false,
+      "id": "fb43f412-4ee6-5092-b65b-170493102487",
+      "name": "hunt renamed",
+      "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+      "tags": [
+       "approved",
+       "untrimmed.tifxyz"
+      ],
+      "writable": true
+     }
+    ]
+   },
+   "ok": true,
+   "seconds": 0.03
+  },
+  {
+   "session": "s2_reopen_p2",
+   "step": "points.list",
+   "result": {
+    "collections": []
+   },
+   "ok": true,
+   "seconds": 0.01
+  },
+  {
+   "session": "s2_reopen_p2",
+   "step": "export.reopened",
+   "result": {
+    "res": {
+     "launch": {
+      "jobId": "job-1",
+      "kind": "objects.export",
+      "objectKind": "surface",
+      "source": "export",
+      "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+      "uuid": "fb43f412-4ee6-5092-b65b-170493102487"
+     },
+     "job": {
+      "consoleTail": [],
+      "externalId": null,
+      "finishedAtMs": 1795982431307,
+      "jobId": "job-1",
+      "kind": "objects.export",
+      "label": "export fb43f412-4ee6-5092-b65b-170493102487 to /dev/shm/vc3d_hunt_20261130/hunt/gui1/e_s2_reopen_p2",
+      "message": "Exported fb43f412-4ee6-5092-b65b-170493102487",
+      "outputPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_s2_reopen_p2",
+      "progress": null,
+      "progressHistory": [
+       {
+        "jobId": "job-1",
+        "kind": "objects.export",
+        "message": "export fb43f412-4ee6-5092-b65b-170493102487 to /dev/shm/vc3d_hunt_20261130/hunt/gui1/e_s2_reopen_p2",
+        "phase": "started",
+        "seq": 1,
+        "source": "export"
+       },
+       {
+        "jobId": "job-1",
+        "kind": "objects.export",
+        "message": "Exported fb43f412-4ee6-5092-b65b-170493102487",
+        "outputPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_s2_reopen_p2",
+        "phase": "finished",
+        "result": {
+         "geometryRevision": "a0f1f569-b7b4-443d-97ed-74c88a7de71f",
+         "kind": "surface",
+         "path": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_s2_reopen_p2",
+         "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+         "uuid": "fb43f412-4ee6-5092-b65b-170493102487",
+         "version": {
+          "generation": "dd3229c2-9a7b-452e-acb4-afbc347be6ff",
+          "object": "fb43f412-4ee6-5092-b65b-170493102487",
+          "store": "116ab827-f1ea-4520-9674-e269f1d90fba",
+          "version": 5
+         }
+        },
+        "seq": 2,
+        "source": "export",
+        "success": true
+       }
+      ],
+      "result": {
+       "geometryRevision": "a0f1f569-b7b4-443d-97ed-74c88a7de71f",
+       "kind": "surface",
+       "path": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_s2_reopen_p2",
+       "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+       "uuid": "fb43f412-4ee6-5092-b65b-170493102487",
+       "version": {
+        "generation": "dd3229c2-9a7b-452e-acb4-afbc347be6ff",
+        "object": "fb43f412-4ee6-5092-b65b-170493102487",
+        "store": "116ab827-f1ea-4520-9674-e269f1d90fba",
+        "version": 5
+       }
+      },
+      "source": "export",
+      "startedAtMs": 1795982431265,
+      "state": "succeeded"
+     }
+    },
+    "shape": [
+     24,
+     64,
+     3
+    ],
+    "equal_source": true,
+    "valid": 1536
+   },
+   "ok": true,
+   "seconds": 0.27
+  },
+  {
+   "session": "s2_reopen_p2",
+   "exit_code": -15
+  },
+  {
+   "session": "s3_reopen_p1",
+   "step": "volume.open",
+   "result": {
+    "opened": true,
+    "volumeId": "20250521151220",
+    "volumeIds": [
+     "20250521151220"
+    ],
+    "vpkgPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1"
+   },
+   "ok": true,
+   "seconds": 0.55
+  },
+  {
+   "session": "s3_reopen_p1",
+   "step": "segments.list",
+   "result": {
+    "loading": false,
+    "segments": [
+     {
+      "active": false,
+      "bound": false,
+      "catalog": false,
+      "id": "fb43f412-4ee6-5092-b65b-170493102487",
+      "name": "hunt renamed",
+      "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+      "tags": [
+       "approved",
+       "untrimmed.tifxyz"
+      ],
+      "writable": true
+     }
+    ]
+   },
+   "ok": true,
+   "seconds": 0.03
+  },
+  {
+   "session": "s3_reopen_p1",
+   "step": "points.list",
+   "result": {
+    "collections": []
+   },
+   "ok": true,
+   "seconds": 0.01
+  },
+  {
+   "session": "s3_reopen_p1",
+   "step": "export.reopened",
+   "result": {
+    "res": {
+     "launch": {
+      "jobId": "job-1",
+      "kind": "objects.export",
+      "objectKind": "surface",
+      "source": "export",
+      "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+      "uuid": "fb43f412-4ee6-5092-b65b-170493102487"
+     },
+     "job": {
+      "consoleTail": [],
+      "externalId": null,
+      "finishedAtMs": 1795982432424,
+      "jobId": "job-1",
+      "kind": "objects.export",
+      "label": "export fb43f412-4ee6-5092-b65b-170493102487 to /dev/shm/vc3d_hunt_20261130/hunt/gui1/e_s3_reopen_p1",
+      "message": "Exported fb43f412-4ee6-5092-b65b-170493102487",
+      "outputPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_s3_reopen_p1",
+      "progress": null,
+      "progressHistory": [
+       {
+        "jobId": "job-1",
+        "kind": "objects.export",
+        "message": "export fb43f412-4ee6-5092-b65b-170493102487 to /dev/shm/vc3d_hunt_20261130/hunt/gui1/e_s3_reopen_p1",
+        "phase": "started",
+        "seq": 1,
+        "source": "export"
+       },
+       {
+        "jobId": "job-1",
+        "kind": "objects.export",
+        "message": "Exported fb43f412-4ee6-5092-b65b-170493102487",
+        "outputPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_s3_reopen_p1",
+        "phase": "finished",
+        "result": {
+         "geometryRevision": "a0f1f569-b7b4-443d-97ed-74c88a7de71f",
+         "kind": "surface",
+         "path": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_s3_reopen_p1",
+         "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+         "uuid": "fb43f412-4ee6-5092-b65b-170493102487",
+         "version": {
+          "generation": "dd3229c2-9a7b-452e-acb4-afbc347be6ff",
+          "object": "fb43f412-4ee6-5092-b65b-170493102487",
+          "store": "116ab827-f1ea-4520-9674-e269f1d90fba",
+          "version": 5
+         }
+        },
+        "seq": 2,
+        "source": "export",
+        "success": true
+       }
+      ],
+      "result": {
+       "geometryRevision": "a0f1f569-b7b4-443d-97ed-74c88a7de71f",
+       "kind": "surface",
+       "path": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/e_s3_reopen_p1",
+       "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+       "uuid": "fb43f412-4ee6-5092-b65b-170493102487",
+       "version": {
+        "generation": "dd3229c2-9a7b-452e-acb4-afbc347be6ff",
+        "object": "fb43f412-4ee6-5092-b65b-170493102487",
+        "store": "116ab827-f1ea-4520-9674-e269f1d90fba",
+        "version": 5
+       }
+      },
+      "source": "export",
+      "startedAtMs": 1795982432381,
+      "state": "succeeded"
+     }
+    },
+    "shape": [
+     24,
+     64,
+     3
+    ],
+    "equal_source": true,
+    "valid": 1536
+   },
+   "ok": true,
+   "seconds": 0.26
+  },
+  {
+   "session": "s3_reopen_p1",
+   "exit_code": -15
+  }
+ ],
+ "snapshots": {
+  "list_after_tags": {
+   "loading": false,
+   "segments": [
+    {
+     "active": false,
+     "bound": true,
+     "catalog": false,
+     "id": "fb43f412-4ee6-5092-b65b-170493102487",
+     "name": "untrimmed",
+     "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+     "tags": [
+      "untrimmed.tifxyz"
+     ],
+     "writable": true
+    }
+   ]
+  },
+  "points_listed": {
+   "collections": [
+    {
+     "color": [
+      0.8401877284049988,
+      0.39438292384147644,
+      0.7830992341041565
+     ],
+     "id": 1,
+     "name": "hunt-A",
+     "points": [
+      {
+       "id": 3,
+       "position": {
+        "x": 5144.26416015625,
+        "y": 2967.522216796875,
+        "z": 21959.6484375
+       },
+       "winding": null
+      },
+      {
+       "id": 2,
+       "position": {
+        "x": 5139.26416015625,
+        "y": 2967.522216796875,
+        "z": 21959.6484375
+       },
+       "winding": null
+      },
+      {
+       "id": 1,
+       "position": {
+        "x": 5134.26416015625,
+        "y": 2967.522216796875,
+        "z": 21959.6484375
+       },
+       "winding": null
+      }
+     ],
+     "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+     "uuid": "f03885f8-ba69-4103-b7f6-69b3d37b1e9d"
+    }
+   ]
+  },
+  "points_after_edits": {
+   "collections": [
+    {
+     "color": [
+      0.8401877284049988,
+      0.39438292384147644,
+      0.7830992341041565
+     ],
+     "id": 1,
+     "name": "hunt-B",
+     "points": [
+      {
+       "id": 3,
+       "position": {
+        "x": 5144.26416015625,
+        "y": 2967.522216796875,
+        "z": 21959.6484375
+       },
+       "winding": null
+      },
+      {
+       "id": 2,
+       "position": {
+        "x": 5141.76416015625,
+        "y": 2968.522216796875,
+        "z": 21959.6484375
+       },
+       "winding": null
+      }
+     ],
+     "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+     "uuid": "f03885f8-ba69-4103-b7f6-69b3d37b1e9d"
+    }
+   ]
+  },
+  "flat_id": "5d828ed3-d146-491b-88dc-c791330b840b",
+  "state_after_save_as": {
+   "entries": [
+    {
+     "kind": "volume",
+     "location": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr",
+     "scope": "everyone"
+    }
+   ],
+   "name": "hunt",
+   "path": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/hunt_p1.vcproj",
+   "writable": true
+  },
+  "list_end_s1": {
+   "loading": false,
+   "segments": [
+    {
+     "active": false,
+     "bound": true,
+     "catalog": false,
+     "id": "5d828ed3-d146-491b-88dc-c791330b840b",
+     "name": "hunt flat",
+     "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+     "tags": [],
+     "writable": true
+    },
+    {
+     "active": false,
+     "bound": true,
+     "catalog": false,
+     "id": "fb43f412-4ee6-5092-b65b-170493102487",
+     "name": "hunt renamed",
+     "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+     "tags": [
+      "approved",
+      "untrimmed.tifxyz"
+     ],
+     "writable": true
+    }
+   ]
+  },
+  "points_end_s1": {
+   "collections": [
+    {
+     "color": [
+      0.8401877284049988,
+      0.39438292384147644,
+      0.7830992341041565
+     ],
+     "id": 1,
+     "name": "hunt-B",
+     "points": [
+      {
+       "id": 3,
+       "position": {
+        "x": 5144.26416015625,
+        "y": 2967.522216796875,
+        "z": 21959.6484375
+       },
+       "winding": null
+      },
+      {
+       "id": 2,
+       "position": {
+        "x": 5141.76416015625,
+        "y": 2968.522216796875,
+        "z": 21959.6484375
+       },
+       "winding": null
+      }
+     ],
+     "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+     "uuid": "f03885f8-ba69-4103-b7f6-69b3d37b1e9d"
+    }
+   ]
+  },
+  "list_s2_reopen_p2": {
+   "loading": false,
+   "segments": [
+    {
+     "active": false,
+     "bound": false,
+     "catalog": false,
+     "id": "fb43f412-4ee6-5092-b65b-170493102487",
+     "name": "hunt renamed",
+     "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+     "tags": [
+      "approved",
+      "untrimmed.tifxyz"
+     ],
+     "writable": true
+    }
+   ]
+  },
+  "points_s2_reopen_p2": {
+   "collections": []
+  },
+  "list_s3_reopen_p1": {
+   "loading": false,
+   "segments": [
+    {
+     "active": false,
+     "bound": false,
+     "catalog": false,
+     "id": "fb43f412-4ee6-5092-b65b-170493102487",
+     "name": "hunt renamed",
+     "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+     "tags": [
+      "approved",
+      "untrimmed.tifxyz"
+     ],
+     "writable": true
+    }
+   ]
+  },
+  "points_s3_reopen_p1": {
+   "collections": []
+  }
+ }
+}

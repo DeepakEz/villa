@@ -1,0 +1,104 @@
+{
+ "warm_create": {
+  "catalog_cached_at_start": true,
+  "after_open": {
+   "volume_id": "20250521151220",
+   "segments": [],
+   "point_collections": [],
+   "catalog_cached": null
+  },
+  "end": {
+   "volume_id": "20250521151220",
+   "segments": [
+    [
+     "untrimmed",
+     true
+    ]
+   ],
+   "point_collections": [
+    [
+     "warm_create-points",
+     1
+    ]
+   ],
+   "catalog_cached": null
+  }
+ },
+ "warm_reopen": {
+  "catalog_cached_at_start": true,
+  "after_open": {
+   "volume_id": "20250521151220",
+   "segments": [
+    [
+     "untrimmed",
+     true
+    ]
+   ],
+   "point_collections": [
+    [
+     "warm_create-points",
+     1
+    ]
+   ],
+   "catalog_cached": null
+  }
+ },
+ "cold_reopen": {
+  "catalog_cached_at_start": false,
+  "after_open": {
+   "volume_id": "20250521151220-8.640um-1.2m-116keV-masked.zarr-84a3d170bf03b388",
+   "segments": [
+    [
+     "untrimmed",
+     false
+    ]
+   ],
+   "point_collections": [],
+   "catalog_cached": null
+  }
+ },
+ "cold_create": {
+  "catalog_cached_at_start": false,
+  "after_open": {
+   "volume_id": "20250521151220-8.640um-1.2m-116keV-masked.zarr-84a3d170bf03b388",
+   "segments": [],
+   "point_collections": [],
+   "catalog_cached": null
+  },
+  "end": {
+   "volume_id": "20250521151220-8.640um-1.2m-116keV-masked.zarr-84a3d170bf03b388",
+   "segments": [
+    [
+     "untrimmed",
+     true
+    ]
+   ],
+   "point_collections": [
+    [
+     "cold_create-points",
+     1
+    ]
+   ],
+   "catalog_cached": null
+  }
+ },
+ "cold_reopen2": {
+  "catalog_cached_at_start": false,
+  "after_open": {
+   "volume_id": "20250521151220-8.640um-1.2m-116keV-masked.zarr-84a3d170bf03b388",
+   "segments": [
+    [
+     "untrimmed",
+     true
+    ]
+   ],
+   "point_collections": [
+    [
+     "cold_create-points",
+     1
+    ]
+   ],
+   "catalog_cached": null
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "warm_create": {
+  "catalog_cached_at_start": true,
+  "after_open": {
+   "volume_id": "20250521151220",
+   "segments": [],
+   "point_collections": [],
+   "catalog_cached": null
+  },
+  "end": {
+   "volume_id": "20250521151220",
+   "segments": [
+    [
+     "untrimmed",
+     true
+    ]
+   ],
+   "point_collections": [
+    [
+     "warm_create-points",
+     1
+    ]
+   ],
+   "catalog_cached": null
+  }
+ },
+ "warm_reopen": {
+  "catalog_cached_at_start": true,
+  "after_open": {
+   "volume_id": "20250521151220",
+   "segments": [
+    [
+     "untrimmed",
+     true
+    ]
+   ],
+   "point_collections": [
+    [
+     "warm_create-points",
+     1
+    ]
+   ],
+   "catalog_cached": null
+  }
+ },
+ "cold_reopen": {
+  "catalog_cached_at_start": false,
+  "after_open": {
+   "volume_id": "20250521151220",
+   "segments": [
+    [
+     "untrimmed",
+     true
+    ]
+   ],
+   "point_collections": [
+    [
+     "warm_create-points",
+     1
+    ]
+   ],
+   "catalog_cached": null
+  }
+ },
+ "cold_create": {
+  "catalog_cached_at_start": false,
+  "after_open": {
+   "volume_id": "20250521151220",
+   "segments": [],
+   "point_collections": [],
+   "catalog_cached": null
+  },
+  "end": {
+   "volume_id": "20250521151220",
+   "segments": [
+    [
+     "untrimmed",
+     true
+    ]
+   ],
+   "point_collections": [
+    [
+     "cold_create-points",
+     1
+    ]
+   ],
+   "catalog_cached": null
+  }
+ },
+ "cold_reopen2": {
+  "catalog_cached_at_start": false,
+  "after_open": {
+   "volume_id": "20250521151220",
+   "segments": [
+    [
+     "untrimmed",
+     true
+    ]
+   ],
+   "point_collections": [
+    [
+     "cold_create-points",
+     1
+    ]
+   ],
+   "catalog_cached": null
+  }
+ }
+}

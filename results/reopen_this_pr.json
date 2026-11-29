@@ -1,0 +1,101 @@
+{
+ "open": {
+  "opened": true,
+  "volumeId": "20250521151220",
+  "volumeIds": [
+   "20250521151220"
+  ],
+  "vpkgPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui_fix"
+ },
+ "segments": [
+  {
+   "active": false,
+   "bound": true,
+   "catalog": false,
+   "id": "fb43f412-4ee6-5092-b65b-170493102487",
+   "name": "hunt renamed",
+   "store": "06b98962-7c76-49a1-bf66-fbb756cccc18",
+   "tags": [
+    "approved",
+    "untrimmed.tifxyz"
+   ],
+   "writable": true
+  }
+ ],
+ "points": [
+  {
+   "color": [
+    0.8401877284049988,
+    0.39438292384147644,
+    0.7830992341041565
+   ],
+   "id": 1,
+   "name": "hunt-B",
+   "points": [
+    {
+     "id": 3,
+     "position": {
+      "x": 5144.26416015625,
+      "y": 2967.522216796875,
+      "z": 21959.6484375
+     },
+     "winding": null
+    },
+    {
+     "id": 2,
+     "position": {
+      "x": 5141.76416015625,
+      "y": 2968.522216796875,
+      "z": 21959.6484375
+     },
+     "winding": null
+    }
+   ],
+   "store": "06b98962-7c76-49a1-bf66-fbb756cccc18",
+   "uuid": "aaa01473-460e-4f7d-9e85-f7e4ad100cf7"
+  }
+ ],
+ "activate": {
+  "activated": true,
+  "alreadyActive": false,
+  "previousSegmentId": null,
+  "segment": {
+   "active": true,
+   "bound": true,
+   "catalog": false,
+   "id": "fb43f412-4ee6-5092-b65b-170493102487",
+   "name": "hunt renamed",
+   "store": "06b98962-7c76-49a1-bf66-fbb756cccc18",
+   "tags": [
+    "approved",
+    "untrimmed.tifxyz"
+   ],
+   "writable": true
+  }
+ },
+ "state_viewers": [
+  {
+   "viewerId": "v1",
+   "surfName": "segmentation"
+  },
+  {
+   "viewerId": "v2",
+   "surfName": "xy plane"
+  },
+  {
+   "viewerId": "v3",
+   "surfName": "seg xz"
+  },
+  {
+   "viewerId": "v4",
+   "surfName": "seg yz"
+  }
+ ],
+ "window": {
+  "base64": null,
+  "filePath": "/dev/shm/vc3d_hunt_20261130/hunt/gui_fix/screens_fix/window.png",
+  "format": "png",
+  "height": 1050,
+  "width": 2300
+ }
+}

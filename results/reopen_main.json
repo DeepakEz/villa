@@ -1,0 +1,58 @@
+{
+ "open": {
+  "opened": true,
+  "volumeId": "20250521151220",
+  "volumeIds": [
+   "20250521151220"
+  ],
+  "vpkgPath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1"
+ },
+ "segments": [
+  {
+   "active": false,
+   "bound": false,
+   "catalog": false,
+   "id": "fb43f412-4ee6-5092-b65b-170493102487",
+   "name": "hunt renamed",
+   "store": "435d2080-06ad-4cf1-bbb6-ca3abfa45001",
+   "tags": [
+    "approved",
+    "untrimmed.tifxyz"
+   ],
+   "writable": true
+  }
+ ],
+ "points": [],
+ "activate_error": {
+  "code": -32005,
+  "data": {
+   "detail": "surface fb43f412-4ee6-5092-b65b-170493102487 could not be opened: object has no unambiguous transform to volume 20250521151220"
+  },
+  "message": "Segment could not be activated"
+ },
+ "state_viewers": [
+  {
+   "viewerId": "v1",
+   "surfName": "segmentation"
+  },
+  {
+   "viewerId": "v2",
+   "surfName": "xy plane"
+  },
+  {
+   "viewerId": "v3",
+   "surfName": "seg xz"
+  },
+  {
+   "viewerId": "v4",
+   "surfName": "seg yz"
+  }
+ ],
+ "window": {
+  "base64": null,
+  "filePath": "/dev/shm/vc3d_hunt_20261130/hunt/gui1/screens_stock/window.png",
+  "format": "png",
+  "height": 1050,
+  "width": 2300
+ }
+}
